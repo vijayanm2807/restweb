@@ -1,0 +1,107 @@
+body {
+    margin: 0;
+    color: white;
+    background-image: url('bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    position: sticky;
+    top: 0; 
+    background-color: black; 
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: orange;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+main {
+    padding: 40px;
+    text-align: center;
+}
+
+h1 {
+    color: orange;
+    margin-bottom: 35px;
+    text-shadow: 2px 2px 6px black;
+}
+
+.team-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.member {
+    background-color: black; 
+    width: 230px;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.member img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.member h3 {
+    margin: 5px 0;
+    color: white;
+}
+
+.member p {
+    margin: 0;
+    color: orange;
+    font-size: 14px;
+}
+.contact-container
+         {
+            display: flex;
+            background-color : black ;  
+            color : white ;
+            justify-content :center;
+            max-width : 500px;  
+            border-radius : 5px ;
+            margin: auto;      
+         }
+
+footer p
+      {
+        font-size: 20px ;
+        font-weight : bold ;
+      }
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 1px;
+    margin-top: auto;
+}

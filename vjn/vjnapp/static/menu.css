@@ -1,0 +1,108 @@
+body {
+    margin: 0;
+    color: white;
+    background-image: url('bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    background-color: black;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: orange;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: whitesmoke;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+main {
+    padding: 40px;
+    max-width: 1100px;
+    margin: auto;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+h1 {
+    text-align: center;
+    color: orange;
+    margin-bottom: 35px;
+    text-shadow: 2px 2px 6px black;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.item {
+    display: flex;
+    background-color: black;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.item img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+}
+
+.info {
+    padding: 15px;
+}
+
+.info h3 {
+    margin: 0 0 8px 0;
+    color: orange;
+}
+
+.info p {
+    margin: 0 0 10px 0;
+    font-size: 13px;
+    color: white;
+}
+
+.info span {
+    font-weight: bold;
+    color: white;
+    font-size: 15px;
+}
+
+footer p
+      {
+        font-size: 20px ;
+        font-weight : bold ;
+      }
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 1px;
+    margin-top: auto;
+}
